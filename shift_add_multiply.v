@@ -11,9 +11,8 @@ reg [3:0] index;
 reg [1:0] state;
 
 parameter start_state = 2'b00;
-parameter data_state = 2'b01;
-parameter calculation_state = 2'b10;
-parameter stop_state = 2'b11;
+parameter calculation_state = 2'b01;
+parameter stop_state = 2'b10;
 
 always@(*) begin
   case(state)
